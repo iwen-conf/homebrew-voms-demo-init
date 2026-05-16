@@ -1,8 +1,8 @@
 class VomsDemoInit < Formula
   desc "Generate a VOMS-style full-stack monorepo architecture demo"
   homepage "https://github.com/iwen-conf/voms-demo-init"
-  url "https://github.com/iwen-conf/voms-demo-init/releases/download/v0.1.0/voms-demo-init-0.1.0.tgz"
-  sha256 "35540a9ac95ca8c73ffd046cfa097a49049cf685e8c6fe35957d41025c1cdad2"
+  url "https://github.com/iwen-conf/voms-demo-init/releases/download/v0.2.0/voms-demo-init-0.2.0.tgz"
+  sha256 "067918c9f546604d4280948401620d06c5e4c519bcb65791b1f9eb34d27947fa"
   license "MIT"
 
   depends_on "node"
